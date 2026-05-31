@@ -1,0 +1,22 @@
+# IntelliJ
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Java
+target/
+*.class
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Node
+node_modules/
